@@ -20,3 +20,6 @@ This project is created as part of my Web Development Internship.
 
 ## How to Run
 Open index.html using a browser or Live Server.
+
+## Developed By
+Reshma P
